@@ -2,20 +2,53 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Patchberry Studio</title>
+<title>BountyLoft | Games for Android</title>
+<meta name="description" content="Meet the games of BountyLoft. Discover CapySwirl and Patchberry, find privacy information and get help from the studio.">
+<meta name="theme-color" content="#081437">
+<link rel="icon" href="swift.webp">
 <style>
-body{max-width:44rem;margin:3rem auto;padding:0 1.4rem;background:#fffbf3;color:#382738;font:17px/1.6 system-ui,sans-serif}
-h1,h2,a{color:#7a2847}.game{display:flex;gap:1rem;align-items:center;margin:1.4rem 0}.game img{width:72px;height:72px;border-radius:18px}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse 65% 27rem at 42% 5%,#114b97,transparent),linear-gradient(160deg,#081437,#0b1637 60%,#201441);color:#fff;font:1rem/1.55 system-ui,sans-serif;min-height:100vh}
+main,footer{max-width:68rem;margin:auto;padding:0 clamp(1rem,4vw,3rem)}
+h1{display:flex;align-items:center;justify-content:center;margin:0;padding:clamp(2rem,6vw,4rem) 0 0;filter:drop-shadow(0 .7rem .6rem #03082070)}
+img{display:block;width:100%;height:auto}
+h1 img:first-child{width:32%;transform:translateY(-4%)}
+h1 img:last-child{width:57%}
+header p{text-align:center;margin:.75rem auto 2.5rem;font-weight:700;font-size:clamp(1.1rem,3vw,1.6rem);text-wrap:balance}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.5rem}
+article{border:1px solid #89c7ff38;border-radius:1.6rem;background:#142349;overflow:hidden;box-shadow:0 1rem 2rem #02092547;display:flex;flex-direction:column}
+h2,article p,article a{margin:1rem 1.4rem 0}
+h2{font-size:1.35rem;line-height:1.25;letter-spacing:-.02em}
+article p{color:#d2e2ff;margin:.6rem 1.4rem;flex:1}
+article a{margin:.3rem 1.4rem 1.25rem;align-self:flex-start}
+a{color:#7cf6ff;text-underline-offset:.24em;font-weight:650;overflow-wrap:anywhere}
+a:hover,a:focus-visible{color:#ffcf69}
+footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding-block:2.3rem;color:#d2e2ff}
+footer p{margin:0}
+@media(max-width:35rem){h1{flex-direction:column}h1 img:first-child{width:58%}h1 img:last-child{width:88%}header p{margin-bottom:1.7rem}}
 </style>
 <main>
-  <h1>Patchberry Studio</h1>
-  <p>Cozy, offline-friendly puzzle games for Android.</p>
-  <div class="game"><img src="patchberry/icon.png" alt=""><div><h2>Patchberry: Match &amp; Collect</h2>
-    <a href="patchberry/privacy.html">Privacy policy</a></div></div>
-  <div class="game"><img src="capyswirl/icon.png" alt=""><div><h2>CapySwirl: Juice Sort</h2>
-    <a href="capyswirl/privacy.html">Privacy policy</a></div></div>
-  <p><a href="delete-data.html">Delete your data</a></p>
-  <h2>Support</h2>
-  <p>Email <a href="mailto:playpatchberry@gmail.com">playpatchberry@gmail.com</a>.</p>
+  <header>
+    <h1><img src="swift.webp" width="1080" height="748" alt=""><img src="bountyloft.webp" width="1210" height="301" alt="BountyLoft"></h1>
+    <p>Small downloads. Big adventures on Android.</p>
+  </header>
+  <div class="games">
+    <article>
+      <img src="capyswirl/feature.webp" width="1024" height="500" alt="">
+      <h2>CapySwirl: Juice Sort</h2>
+      <p>Join Pip at the juice stand. Pour colorful layers, one glass at a time, in 100 offline puzzles.</p>
+      <a href="capyswirl/privacy.html">CapySwirl privacy policy</a>
+    </article>
+    <article>
+      <img src="patchberry/feature.webp" width="1024" height="500" alt="">
+      <h2>Patchberry: Match &amp; Collect</h2>
+      <p>Match plush patches in threes, make room in your tray and collect 12 stitched designs. Play offline.</p>
+      <a href="patchberry/privacy.html">Patchberry privacy policy</a>
+    </article>
+  </div>
 </main>
+<footer>
+  <p>Support: <a href="mailto:playpatchberry@gmail.com">playpatchberry@gmail.com</a></p>
+  <a href="delete-data.html">Delete your data</a>
+</footer>
 </html>
