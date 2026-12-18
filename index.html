@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BountyLoft | Games for Android</title>
 <link rel="canonical" href="https://bountyloft.com/">
-<meta name="description" content="Watch the ApexTide racing trailer, discover CapySwirl and Patchberry, and find privacy information and support for BountyLoft’s Android games.">
+<meta name="description" content="Watch gameplay trailers for ApexTide, CapySwirl and Patchberry. Invited testers can join each Android game’s closed test on Google Play.">
 <meta name="theme-color" content="#081437">
 <link rel="icon" href="swift.webp">
 <style>
@@ -16,21 +16,26 @@ img{display:block;width:100%;height:auto}
 h1 img:first-child{width:32%;transform:translateY(-4%)}
 h1 img:last-child{width:57%}
 header p{text-align:center;margin:.75rem auto 2.5rem;font-weight:700;font-size:clamp(1.1rem,3vw,1.6rem);text-wrap:balance}
-.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.5rem}
-article{border:1px solid #89c7ff38;border-radius:1.6rem;background:#142349;overflow:hidden;box-shadow:0 1rem 2rem #02092547;display:flex;flex-direction:column}
-h2,article p,article a{margin:1rem 1.4rem 0}
+.games{display:grid;gap:1.5rem}
+article,#testing{border:1px solid #89c7ff38;border-radius:1.6rem;background:#142349;overflow:hidden;box-shadow:0 1rem 2rem #02092547;scroll-margin-top:1rem}
+#testing{margin-bottom:1.5rem;padding:1.4rem;text-align:center}
+#testing h2{margin:0}
+#testing p{max-width:43rem;margin:.6rem auto 1rem;color:#d2e2ff;text-wrap:balance}
+#testing nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.75rem}
+#testing a{display:flex;align-items:center;justify-content:center;gap:.65rem}
+#testing img{width:2rem;border-radius:22%}
 h2{font-size:1.35rem;line-height:1.25;letter-spacing:-.02em}
-article p{color:#d2e2ff;margin:.6rem 1.4rem;flex:1}
+article p{color:#d2e2ff;margin:.6rem 1.4rem}
 article a{margin:.3rem 1.4rem 1.25rem;align-self:flex-start}
-.spotlight{grid-column:1/-1;display:grid;grid-template-columns:1fr;background:linear-gradient(115deg,#08162c,#142349)}
+.spotlight{display:grid;grid-template-columns:1fr;background:linear-gradient(115deg,#08162c,#142349)}
 .spotlight video{display:block;width:100%;height:auto;aspect-ratio:16/9;align-self:center;background:#071226}
 .spotlight div{display:flex;flex-direction:column;justify-content:center;padding-top:1.25rem}
 .spotlight small{margin:0 1.4rem;color:#ffcf69;font-weight:700;letter-spacing:.085em;text-transform:uppercase}
-.spotlight h2{display:flex;align-items:center;gap:.8rem;margin-top:.75rem;font-size:clamp(1.35rem,3vw,1.8rem);text-wrap:balance}
+.spotlight h2{display:flex;align-items:center;gap:.8rem;margin:.75rem 1.4rem 0;font-size:clamp(1.35rem,3vw,1.8rem);text-wrap:balance}
 .spotlight h2 img{width:clamp(3.5rem,7vw,4.5rem);flex:none;border-radius:22%;box-shadow:0 .25rem 1rem #02092580}
-.spotlight p{flex:none}
-.spotlight .join{background:#4af3d9;color:#071226;padding:.65rem 1rem;border-radius:.7rem;text-decoration:none;margin-bottom:.65rem}
-.spotlight .join:hover,.spotlight .join:focus-visible{background:#ffcf69}
+.join{display:inline-block;background:#4af3d9;color:#071226;padding:.65rem 1rem;border-radius:.7rem;text-decoration:none}
+.spotlight .join{margin-bottom:.65rem}
+.join:hover,.join:focus-visible{background:#ffcf69;color:#071226}
 @media(min-width:51rem){.spotlight{grid-template-columns:56% 1fr}}
 a{color:#7cf6ff;text-underline-offset:.24em;font-weight:650;overflow-wrap:anywhere}
 a:hover,a:focus-visible{color:#ffcf69}
@@ -43,6 +48,15 @@ footer p{margin:0}
     <h1><img src="swift.webp" width="1080" height="748" alt=""><img src="bountyloft.webp" width="1210" height="301" alt="BountyLoft"></h1>
     <p>Small downloads. Big adventures on Android.</p>
   </header>
+  <section id="testing" aria-labelledby="testing-title">
+    <h2 id="testing-title">Join the closed tests</h2>
+    <p>Sign in with your invited Google account. Open each game below, tap <strong>Become a tester</strong> and install it from Google Play. Each game needs its own confirmation.</p>
+    <nav aria-label="Google Play closed test invitations">
+      <a class="join" href="https://play.google.com/apps/testing/com.tidecircuit.apextide" target="_blank" rel="noopener"><img src="apextide/icon.webp" alt="">Join ApexTide</a>
+      <a class="join" href="https://play.google.com/apps/testing/com.algebra1415011.capyswirl" target="_blank" rel="noopener"><img src="capyswirl/icon.png" alt="">Join CapySwirl</a>
+      <a class="join" href="https://play.google.com/apps/testing/com.patchberry.matchcollect" target="_blank" rel="noopener"><img src="patchberry/icon.png" alt="">Join Patchberry</a>
+    </nav>
+  </section>
   <div class="games">
     <article class="spotlight" id="apextide">
       <video controls playsinline preload="none" poster="apextide/feature.webp" width="1920" height="1080" aria-label="ApexTide gameplay trailer, 30 seconds">
@@ -53,22 +67,38 @@ footer p{margin:0}
       <div>
         <small>Closed test in India · Invite only</small>
         <h2><img src="apextide/icon.webp" width="192" height="192" alt="">ApexTide: World Tour Racing</h2>
-        <p>Drift through tight bends and launch off sky ramps as you race the clock from Paris to Tokyo. 20 cities. One challenge. Can you finish the tour?</p>
-        <a class="join" href="https://play.google.com/apps/testing/com.tidecircuit.apextide">Join the closed test</a>
+        <p>Drift through tight bends and launch off sky ramps as you race the clock across 220 cities in 11 tours.</p>
+        <a class="join" href="https://play.google.com/apps/testing/com.tidecircuit.apextide" target="_blank" rel="noopener" aria-label="Join the ApexTide closed test">Join the closed test</a>
         <a href="apextide/privacy.html">ApexTide privacy policy</a>
       </div>
     </article>
-    <article>
-      <img src="capyswirl/feature.webp" width="1024" height="500" alt="">
-      <h2>CapySwirl: Juice Sort</h2>
-      <p>Join Pip at the juice stand. Pour colorful layers, one glass at a time, in 100 offline puzzles.</p>
-      <a href="capyswirl/privacy.html">CapySwirl privacy policy</a>
+    <article class="spotlight" id="capyswirl">
+      <video controls playsinline preload="none" poster="capyswirl/feature.webp" width="1920" height="1080" aria-label="CapySwirl gameplay trailer, 20 seconds">
+        <source src="capyswirl/trailer.mp4" type="video/mp4">
+        <track kind="captions" src="capyswirl/captions.vtt" srclang="en" label="English">
+        <a href="capyswirl/trailer.mp4">Watch the CapySwirl trailer</a>
+      </video>
+      <div>
+        <small>Closed test · Invite only</small>
+        <h2><img src="capyswirl/icon.png" width="512" height="512" alt="">CapySwirl: Juice Sort</h2>
+        <p>Join Pip at the juice stand. Pour colorful layers, one glass at a time, in 100 offline puzzles.</p>
+        <a class="join" href="https://play.google.com/apps/testing/com.algebra1415011.capyswirl" target="_blank" rel="noopener" aria-label="Join the CapySwirl closed test">Join the closed test</a>
+        <a href="capyswirl/privacy.html">CapySwirl privacy policy</a>
+      </div>
     </article>
-    <article>
-      <img src="patchberry/feature.webp" width="1024" height="500" alt="">
-      <h2>Patchberry: Match &amp; Collect</h2>
-      <p>Match plush patches in threes, make room in your tray and collect 12 stitched designs. Play offline.</p>
-      <a href="patchberry/privacy.html">Patchberry privacy policy</a>
+    <article class="spotlight" id="patchberry">
+      <video controls playsinline preload="none" poster="patchberry/feature.webp" width="1920" height="1080" aria-label="Patchberry gameplay trailer, 20 seconds">
+        <source src="patchberry/trailer.mp4" type="video/mp4">
+        <track kind="captions" src="patchberry/captions.vtt" srclang="en" label="English">
+        <a href="patchberry/trailer.mp4">Watch the Patchberry trailer</a>
+      </video>
+      <div>
+        <small>Closed test · Invite only</small>
+        <h2><img src="patchberry/icon.png" width="512" height="512" alt="">Patchberry: Match &amp; Collect</h2>
+        <p>Match plush patches in threes, make room in your tray and collect 12 stitched designs. Play offline.</p>
+        <a class="join" href="https://play.google.com/apps/testing/com.patchberry.matchcollect" target="_blank" rel="noopener" aria-label="Join the Patchberry closed test">Join the closed test</a>
+        <a href="patchberry/privacy.html">Patchberry privacy policy</a>
+      </div>
     </article>
   </div>
 </main>
@@ -76,4 +106,12 @@ footer p{margin:0}
   <p>Support: <a href="mailto:playpatchberry@gmail.com">playpatchberry@gmail.com</a></p>
   <a href="delete-data.html">Delete your data</a>
 </footer>
+<script>
+const trailers = document.querySelectorAll('video');
+for (const player of trailers) {
+  player.addEventListener('play', () => {
+    for (const other of trailers) if (other !== player) other.pause();
+  });
+}
+</script>
 </html>
